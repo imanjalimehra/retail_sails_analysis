@@ -1,0 +1,32 @@
+[client]
+toolbarMode = "viewer"
+
+[logger]
+hideWelcomeMessage = true
+
+[server]
+runOnSave = true
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+font = "sans-serif"
+metricValueFontSize = "1.65rem"
+metricValueFontWeight = 650
+
+[theme.light]
+primaryColor = "#414FC3"
+backgroundColor = "#F4F6FC"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#172344"
+borderColor = "#D7DFF1"
+showWidgetBorder = true
+
+[theme.dark]
+primaryColor = "#A4B1FF"
+backgroundColor = "#101527"
+secondaryBackgroundColor = "#1B233C"
+textColor = "#EDF0FF"
+borderColor = "#35415E"
+showWidgetBorder = true

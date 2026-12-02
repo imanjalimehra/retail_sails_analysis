@@ -1,0 +1,142 @@
+:root {
+    --retail-content-width: 88rem;
+    --retail-gutter: clamp(1rem, 3vw, 3rem);
+    --retail-panel: color-mix(in srgb, currentColor 4%, transparent);
+    --retail-line: color-mix(in srgb, currentColor 14%, transparent);
+    --retail-indigo: #6b7aeb;
+}
+
+[data-testid="stMainBlockContainer"] {
+    max-width: var(--retail-content-width);
+    padding: .85rem var(--retail-gutter) 2rem;
+}
+
+header[data-testid="stHeader"] {
+    inset-inline: 0;
+    width: 100%;
+    max-width: var(--retail-content-width);
+    margin-inline: auto;
+    background: transparent;
+    pointer-events: none;
+}
+[data-testid="stHeader"] [data-testid="stToolbar"] { pointer-events: none; }
+[data-testid="stHeader"] [data-testid="stMainMenu"] {
+    position: absolute;
+    top: .85rem;
+    right: var(--retail-gutter);
+    pointer-events: auto;
+}
+[data-testid="stHeader"] [data-testid="stMainMenuButton"] { min-height: 2.25rem; }
+
+.st-key-report_nav {
+    min-height: 2.5rem;
+    padding: 0 2.5rem .75rem 0;
+    border-bottom: 1px solid var(--retail-line);
+}
+
+.retail-brand {
+    display: flex;
+    align-items: center;
+    gap: .65rem;
+    white-space: nowrap;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: -.025em;
+}
+.retail-brand span {
+    display: grid;
+    place-items: center;
+    width: 2rem;
+    height: 2rem;
+    border-radius: .55rem;
+    color: #fff;
+    background: #4959cf;
+    font-size: .8rem;
+    letter-spacing: .04em;
+}
+.st-key-report_nav [data-variant="pills"] {
+    min-height: 2.125rem;
+    border: 1px solid transparent;
+    border-radius: .5rem;
+    font-size: .875rem;
+    font-weight: 550;
+}
+.st-key-report_nav [data-variant="pills"][data-selected] {
+    background: color-mix(in srgb, currentColor 12%, transparent);
+}
+
+.st-key-report_scope {
+    padding: clamp(.9rem, 2vw, 1.35rem);
+    border-radius: .9rem;
+    border: 1px solid var(--retail-line);
+    background: linear-gradient(104deg, #6b7aeb20, #6b7aeb06 70%), var(--retail-panel);
+}
+.report-heading h1 {
+    margin: 0;
+    padding: 0;
+    font-size: clamp(1.45rem, 2.7vw, 2.05rem);
+    line-height: 1.15;
+    letter-spacing: -.038em;
+}
+.report-heading p {
+    margin: .4rem 0 0;
+    font-size: .83rem;
+    opacity: .8;
+    font-variant-numeric: tabular-nums;
+}
+.report-heading p span { padding: 0 .2rem; }
+.st-key-report_scope [data-testid="stColumn"]:last-child {
+    display: flex;
+    align-items: flex-end;
+}
+
+.st-key-executive_kpis [data-testid="stMetric"],
+.st-key-customer_kpis [data-testid="stMetric"] {
+    border-radius: .85rem;
+    background: var(--retail-panel);
+    border-top: 2px solid var(--retail-indigo);
+}
+.st-key-executive_kpis [data-testid="stMetricValue"],
+.st-key-supporting_metrics [data-testid="stMetricValue"],
+.st-key-customer_kpis [data-testid="stMetricValue"] {
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -.035em;
+}
+.st-key-supporting_metrics [data-testid="stMetricValue"] {
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.st-key-overview_signal {
+    border-radius: .65rem;
+    border-left: 3px solid var(--retail-indigo);
+    background: #6b7aeb16;
+}
+.st-key-overview_signal p { font-size: .88rem; }
+.st-key-monthly_chart_heading,
+.st-key-category_chart_heading { min-height: 2.55rem; }
+.chart-title {
+    margin: 0;
+    padding: 0;
+    font-size: 1.05rem;
+    line-height: 1.3;
+    font-weight: 650;
+    letter-spacing: -.018em;
+}
+.st-key-trend_panel,
+.st-key-category_panel,
+.st-key-ranking_panel,
+.st-key-discount_panel,
+.st-key-region_panel,
+.st-key-segment_panel,
+.st-key-explorer_panel {
+    background: var(--retail-panel);
+    border-radius: .85rem;
+    min-width: 0;
+}
+
+@media (max-width: 720px) {
+    .st-key-report_nav { column-gap: .85rem; row-gap: .35rem; }
+    .st-key-report_nav [data-variant="pills"] { padding-inline: .45rem; }
+    .st-key-report_scope [data-testid="stColumn"]:last-child { align-items: flex-start; }
+}

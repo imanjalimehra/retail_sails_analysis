@@ -1,6 +1,2 @@
-pandas
-numpy
-matplotlib
-seaborn
-plotly
-streamlit
+# Compatibility with the original setup command.
+-r requirements.txt

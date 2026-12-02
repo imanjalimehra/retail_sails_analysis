@@ -3,3 +3,9 @@ venv/
 .venv/
 __pycache__/
 .DS_Store
+
+.pytest_cache/
+.streamlit/secrets.toml
+data/
+outputs/retail_analytics.db*
+outputs/current_reports/
